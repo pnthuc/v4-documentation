@@ -22,7 +22,7 @@ Go to the Rust client library.
 cd v4-clients/v4-client-rs
 ```
 
-Now, we can run an example file. Let's run `accounts_endpoint` example.
+Now, we can run an example file. Let's run the `account_endpoint` example.
 
 ```bash
 cargo run --example account_endpoint
@@ -44,7 +44,7 @@ Or add it manually to `Cargo.toml`.
 
 ```toml [Cargo.toml]
 [dependencies]
-dydx = "0.2.0"  # Replace with the latest version // [!code ++]
+dydx = "0.3.0"  # Replace with the latest version // [!code ++]
 ```
 :::
 
@@ -93,3 +93,5 @@ endpoint = "https://faucet.v4testnet.dydx.exchange"
 :::
 
 The optional `[noble]` section configures the [Noble client](/noble-client). Since the v9.9 upgrade, Noble-to-dYdX deposits are rejected (code 13), so do not use the Noble client to deposit. It can still be used for withdrawals through Noble until governance closes the Noble exit. See the [Canonical USDC integrator guide](/interaction/deposits-withdrawals/usdc-migration).
+
+If you are comparing client libraries across the Cosmos ecosystem, see the [Chain.Love Cosmos SDKs directory](https://cosmos.chain.love/toolbox/sdks).
